@@ -6,7 +6,7 @@
     #orbit { animation: orbit 24s linear infinite; transform-origin: 742px 151px; }
     #signal { animation: breathe 2.4s ease-in-out infinite; }
   `}</style>
-  <svg width="860" height="300" style={{ position: 'absolute', inset: 0 }}>
+  <svg width="860" height="300" style={{ position: 'absolute', top: 0, left: 0 }}>
     <defs>
       <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
         <path d="M 42 0 L 0 0 0 42" fill="none" stroke="rgba(36,52,71,.42)" strokeWidth="1" />
@@ -89,6 +89,9 @@ I enjoy the part of data work where technical detail meets business context: def
 <p>
   <img src="https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=F59E0B" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-111827?style=flat-square&logoColor=22D3EE" alt="SQL" />
+  <img src="https://img.shields.io/badge/PySpark-111827?style=flat-square&logo=apachespark&logoColor=F59E0B" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Databricks-111827?style=flat-square&logo=databricks&logoColor=F59E0B" alt="Databricks" />
+  <img src="https://img.shields.io/badge/Delta_Lake-111827?style=flat-square&logoColor=22D3EE" alt="Delta Lake" />
   <img src="https://img.shields.io/badge/BigQuery-111827?style=flat-square&logo=googlebigquery&logoColor=22D3EE" alt="BigQuery" />
   <img src="https://img.shields.io/badge/Pandas-111827?style=flat-square&logo=pandas&logoColor=F8FAFC" alt="Pandas" />
   <img src="https://img.shields.io/badge/NumPy-111827?style=flat-square&logo=numpy&logoColor=22D3EE" alt="NumPy" />
@@ -102,17 +105,17 @@ I enjoy the part of data work where technical detail meets business context: def
 
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
+| **[ShopStream Lakehouse](https://github.com/marvrch/shopstream_lakehouse)** | Batch and event ingestion, Bronze–Silver–Gold transformations, and sales analytics on Databricks. | `Databricks` `PySpark` `Delta Lake` `Lakeflow` |
 | **[Kimia Farma Performance Analytics](https://github.com/marvrch/Kimia-Farma-Performance-Analytics)** | Business performance analysis from 2020–2023, translated into an interactive decision-support dashboard. | `BigQuery` `Looker Studio` |
 | **[SaleCraft Data Wrangling](https://github.com/marvrch/SaleCraft_DataWrangling)** | Auditable cleaning, data-quality checks, and feature preparation from messy retail invoices. | `Python` `Pandas` `NumPy` |
 | **[Retail Sales & Customer Analysis](https://github.com/marvrch/Retail-Business-Sales-Customer-Analysis)** | KPI design and RFM segmentation used to surface retention and sales opportunities. | `SQL Server` `Power BI` |
-| **[Smartphone Price Prediction](https://github.com/marvrch/Smartphone-Price-Prediction)** | Leak-safe regression workflow with a tuned SVR model and a deployed prediction app. | `scikit-learn` `Streamlit` |
 
-> **Now:** strengthening my data engineering fundamentals through the [Data Engineering Zoomcamp](https://github.com/marvrch/data-engineering-zoomcamp), with an emphasis on reproducible workflows and solid foundations.
+> **Now:** building data pipelines with Databricks, PySpark, and Delta Lake, with a focus on data quality and orchestration.
 
 ## GitHub pulse
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marvrch&bg_color=0B0F14&color=94A3B8&line=22D3EE&point=F59E0B&area=true&hide_border=true" alt="Marvin's GitHub contribution graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=marvrch&bg_color=0B0F14&color=94A3B8&line=22D3EE&point=F59E0B&area=true&hide_border=true" alt="Marvin's GitHub contribution graph" />
 </p>
 
 <details>
@@ -131,3 +134,4 @@ I enjoy the part of data work where technical detail meets business context: def
   <sub>Build clearly · Measure honestly · Keep learning</sub><br>
   <sub>Header rendered with <a href="https://github.com/collectioneur/readme-aura">readme-aura</a>.</sub>
 </p>
+
