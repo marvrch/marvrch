@@ -48,11 +48,9 @@ Through hands-on projects, I’m strengthening my ability to design, test, and o
 
 <p>
   <img src="https://img.shields.io/badge/Databricks-FBF6EF?style=for-the-badge&logo=databricks&logoColor=B74B24" alt="Databricks" height="40" />
-  <img src="https://img.shields.io/badge/Delta_Lake-FBF6EF?style=for-the-badge&logoColor=B74B24" alt="Delta Lake" height="40" />
   <img src="https://img.shields.io/badge/BigQuery-FBF6EF?style=for-the-badge&logo=googlebigquery&logoColor=B74B24" alt="BigQuery" height="40" />
   <img src="https://img.shields.io/badge/Snowflake-FBF6EF?style=for-the-badge&logo=snowflake&logoColor=B74B24" alt="Snowflake" height="40" />
   <img src="https://img.shields.io/badge/DuckDB-FBF6EF?style=for-the-badge&logo=duckdb&logoColor=B74B24" alt="DuckDB" height="40" />
-  <img src="https://img.shields.io/badge/Parquet-FBF6EF?style=for-the-badge&logo=apacheparquet&logoColor=B74B24" alt="Parquet" height="40" />
 </p>
 
 ### Transformation & orchestration
