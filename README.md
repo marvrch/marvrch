@@ -36,41 +36,41 @@ Through hands-on projects, I’m strengthening my ability to design, test, and o
 
 ## Toolbox
 
-<sub>Languages & processing</sub>
+### Languages & processing
 
 <p>
-  <img src="https://img.shields.io/badge/Python-2B211C?style=flat-square&logo=python&logoColor=F29D68" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-2B211C?style=flat-square&logoColor=F29D68" alt="SQL" />
-  <img src="https://img.shields.io/badge/PySpark-2B211C?style=flat-square&logo=apachespark&logoColor=F29D68" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Python-FBF6EF?style=for-the-badge&logo=python&logoColor=B74B24" alt="Python" height="40" />
+  <img src="https://img.shields.io/badge/SQL-FBF6EF?style=for-the-badge&logoColor=B74B24" alt="SQL" height="40" />
+  <img src="https://img.shields.io/badge/PySpark-FBF6EF?style=for-the-badge&logo=apachespark&logoColor=B74B24" alt="PySpark" height="40" />
 </p>
 
-<sub>Platforms & storage</sub>
+### Platforms & storage
 
 <p>
-  <img src="https://img.shields.io/badge/Databricks-2B211C?style=flat-square&logo=databricks&logoColor=F29D68" alt="Databricks" />
-  <img src="https://img.shields.io/badge/Delta_Lake-2B211C?style=flat-square&logoColor=F29D68" alt="Delta Lake" />
-  <img src="https://img.shields.io/badge/BigQuery-2B211C?style=flat-square&logo=googlebigquery&logoColor=F29D68" alt="BigQuery" />
-  <img src="https://img.shields.io/badge/Snowflake-2B211C?style=flat-square&logo=snowflake&logoColor=F29D68" alt="Snowflake" />
-  <img src="https://img.shields.io/badge/DuckDB-2B211C?style=flat-square&logo=duckdb&logoColor=F29D68" alt="DuckDB" />
-  <img src="https://img.shields.io/badge/Parquet-2B211C?style=flat-square&logo=apacheparquet&logoColor=F29D68" alt="Parquet" />
+  <img src="https://img.shields.io/badge/Databricks-FBF6EF?style=for-the-badge&logo=databricks&logoColor=B74B24" alt="Databricks" height="40" />
+  <img src="https://img.shields.io/badge/Delta_Lake-FBF6EF?style=for-the-badge&logoColor=B74B24" alt="Delta Lake" height="40" />
+  <img src="https://img.shields.io/badge/BigQuery-FBF6EF?style=for-the-badge&logo=googlebigquery&logoColor=B74B24" alt="BigQuery" height="40" />
+  <img src="https://img.shields.io/badge/Snowflake-FBF6EF?style=for-the-badge&logo=snowflake&logoColor=B74B24" alt="Snowflake" height="40" />
+  <img src="https://img.shields.io/badge/DuckDB-FBF6EF?style=for-the-badge&logo=duckdb&logoColor=B74B24" alt="DuckDB" height="40" />
+  <img src="https://img.shields.io/badge/Parquet-FBF6EF?style=for-the-badge&logo=apacheparquet&logoColor=B74B24" alt="Parquet" height="40" />
 </p>
 
-<sub>Transformation & orchestration</sub>
+### Transformation & orchestration
 
 <p>
-  <img src="https://img.shields.io/badge/dbt-2B211C?style=flat-square&logo=dbt&logoColor=F29D68" alt="dbt" />
-  <img src="https://img.shields.io/badge/Apache_Airflow-2B211C?style=flat-square&logo=apacheairflow&logoColor=F29D68" alt="Apache Airflow" />
-  <img src="https://img.shields.io/badge/Docker-2B211C?style=flat-square&logo=docker&logoColor=F29D68" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-2B211C?style=flat-square&logo=git&logoColor=F29D68" alt="Git" />
+  <img src="https://img.shields.io/badge/dbt-FBF6EF?style=for-the-badge&logo=dbt&logoColor=B74B24" alt="dbt" height="40" />
+  <img src="https://img.shields.io/badge/Apache_Airflow-FBF6EF?style=for-the-badge&logo=apacheairflow&logoColor=B74B24" alt="Apache Airflow" height="40" />
+  <img src="https://img.shields.io/badge/Docker-FBF6EF?style=for-the-badge&logo=docker&logoColor=B74B24" alt="Docker" height="40" />
+  <img src="https://img.shields.io/badge/Git-FBF6EF?style=for-the-badge&logo=git&logoColor=B74B24" alt="Git" height="40" />
 </p>
 
-<sub>Serving & visualization</sub>
+### Serving & visualization
 
 <p>
-  <img src="https://img.shields.io/badge/Streamlit-2B211C?style=flat-square&logo=streamlit&logoColor=F29D68" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Looker_Studio-2B211C?style=flat-square&logo=looker&logoColor=F29D68" alt="Looker Studio" />
-  <img src="https://img.shields.io/badge/Power_BI-2B211C?style=flat-square&logoColor=F29D68" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Tableau-2B211C?style=flat-square&logoColor=F29D68" alt="Tableau" />
+  <img src="https://img.shields.io/badge/Streamlit-FBF6EF?style=for-the-badge&logo=streamlit&logoColor=B74B24" alt="Streamlit" height="40" />
+  <img src="https://img.shields.io/badge/Looker_Studio-FBF6EF?style=for-the-badge&logo=looker&logoColor=B74B24" alt="Looker Studio" height="40" />
+  <img src="https://img.shields.io/badge/Power_BI-FBF6EF?style=for-the-badge&logoColor=B74B24" alt="Power BI" height="40" />
+  <img src="https://img.shields.io/badge/Tableau-FBF6EF?style=for-the-badge&logoColor=B74B24" alt="Tableau" height="40" />
 </p>
 
 ## Selected work
