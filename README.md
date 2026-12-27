@@ -75,7 +75,7 @@ Through hands-on projects, I’m strengthening my ability to design, test, and o
 
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
-| **[AirLens Air Quality Platform](https://github.com/marvrch/airlens_air_quality_platform)** | Scheduled air-quality pipeline across 20 cities, with multi-API ingestion, tested data models, and containerized orchestration. | `Databricks` `dbt` `Airflow` `DuckDB` |
+| **[AirLens Air Quality Lakehouse](https://github.com/marvrch/airlens-air-quality-lakehouse)** | Scheduled air-quality pipeline across 20 cities, with multi-API ingestion, tested data models, and containerized orchestration. | `Databricks` `dbt` `Airflow` `DuckDB` |
 | **[ShopStream Lakehouse](https://github.com/marvrch/shopstream_lakehouse)** | Retail lakehouse with Bronze–Silver–Gold batch processing and a separate pipeline for simulated order events. | `Databricks` `PySpark` `Delta Lake` `Lakeflow` |
 | **[Kimia Farma Performance Analytics](https://github.com/marvrch/Kimia-Farma-Performance-Analytics)** | Sales, profit, and branch performance analysis for 2020–2023, presented through an interactive dashboard. | `BigQuery` `Looker Studio` |
 
